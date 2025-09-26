@@ -1,29 +1,23 @@
-# ToDoList
+# To-Do List
 
-This template should help get you started developing with Vue 3 in Vite.
+使用 **Vue 3 + Vite + Tailwind CSS** 
+**Options API** 與 **Composition API** 練習。
 
-## Recommended IDE Setup
+## 技術棧
+- **語言**: JavaScript  
+- **框架**: Vue 3  
+- **開發工具**: Vite, VSCode  
+- **樣式**: Tailwind CSS  
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 功能特色
+- 實踐CRUD的方式
+- 新增待辦事項  
+- 編輯待辦事項（儲存或取消）  
+- 刪除待辦事項  
+- 勾選完成狀態  
+- localStorage 同步，刷新頁面資料不會消失  
+- 支援 Options API 與 Composition API 切換練習  
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
+### 安裝依賴
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
